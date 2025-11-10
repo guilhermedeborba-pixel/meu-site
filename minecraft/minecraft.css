@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background-color: #e0f2f1;
+  color: #333;
+}
+
+.hero {
+  background-color: #388e3c; /* verde do Minecraft */
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.alinhamentoimg {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.cover {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+}
+
+.description {
+  text-align: left;
+}
+
+.description h2 {
+  color: #2e7d32;
+}
+
+ul {
+  list-style: square;
+  margin-left: 20px;
+}
+
+.botaoparahome {
+  display: inline-block;
+  margin-top: 30px;
+  background-color: #388e3c;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.botaoparahome:hover {
+  background-color: #2e7d32;
+}
